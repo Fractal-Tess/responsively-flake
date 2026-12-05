@@ -20,7 +20,7 @@ stdenv.mkDerivation (finalAttrs: {
   buildOfflineCache = fetchYarnDeps {
     name = "responsively-build-deps";
     yarnLock = "${finalAttrs.src}/yarn.lock";
-    hash = "sha256-sO2VFnFaSu/v+V/kmu0H0u+QMz+9oYU+Qp8lq6v6mPg=";
+    hash = "sha256-0Y6psX8mOEYxuyqGOJvj1LZktpsa5Wniqxpqmn+oXC8=";
   };
   runtimeOfflineCache = fetchYarnDeps {
     name = "responsively-runtime-deps";
