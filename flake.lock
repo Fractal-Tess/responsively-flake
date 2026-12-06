@@ -25,11 +25,11 @@
     "source": {
       "flake": false,
       "locked": {
-        "lastModified": 1796483364,
-        "narHash": "sha256-+WC61QzFTfqDC3frbaajvhEe/Og43MJ2cQUP54IlNGA=",
+        "lastModified": 1796548297,
+        "narHash": "sha256-T7znVUhrfh7gRHnOSHG/yAQoAnMo9+C19U1zaRk+mFU=",
         "owner": "responsively-org",
         "repo": "responsively-app",
-        "rev": "754e914e47510dbd0b81d35fc4df61c3ef3b8220",
+        "rev": "299d0530dfd2f4d729d5b5cba61ed81a7617b757",
         "type": "github"
       },
       "original": {
